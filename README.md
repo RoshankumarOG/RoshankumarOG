@@ -17,7 +17,7 @@
 ## 🚀 Featured Projects
 - **[TransitFlow Delhi](https://github.com/RoshankumarOG/transport-transitflow-delhi)** — Multi-modal Delhi bus & metro route planner with ETA predictions, fare comparisons, and interactive OpenStreetMap overlays.
 
-- **[Switchyard (Prompt-to-Experiment Studio)](https://github.com/RoshankumarOG/flagsmith-experiment-by-_the-lord)** — No-login feature-flag rollout studio and AI experimentation playground built with Next.js, Gemini API, and Flagsmith.
+- **[Switchyard (Prompt-to-Experiment Studio)](https://github.com/RoshankumarOG/flagsmith-experiment-by-_the-lord)** — No-login feature-flag rollout studio and AI experimentation playground built with Next.js, Gemini API, and Flagsmith.(scored 27/30)
 
 - **[AeroAlert](https://aero-alert-seven.vercel.app)** — Environmental monitoring hackathon project (*Top 25, WeMakeDevs Environmental Hacks*).
 
