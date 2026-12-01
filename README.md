@@ -5,7 +5,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 1st-year B.Tech CSE student at **IIIT-Delhi**
+- 🎓 B.Tech CSE student at **IIIT-Delhi** ,will graduate in 20230
 - 🏆 Consistently **top 1% in hackathons**
 - 🚀 Building real-world **full-stack & AI tools**
 - 📍 Based in **Delhi, India**
