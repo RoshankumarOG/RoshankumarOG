@@ -1,25 +1,24 @@
 # Hi there, I'm Roshan Kumar 👋
 
-**1st-year CSE @ IIIT-Delhi '30 | Consistently top 1% in hackathons | Turning ideas into real-world full-stack & AI tools**
+*1st-year CSE @ IIIT-Delhi '30 | Hackathon finalist | Building real-world full-stack & AI tools*
 
----
-
-### 👨‍💻 About Me
-- 🎓 B.Tech CSE student at **IIIT-Delhi** ,will graduate in 20230
-- 🏆 Consistently **top 1% in hackathons**
-- 🚀 Building real-world **full-stack & AI tools**
+## 👨‍💻 About Me
+- 🎓 B.Tech CSE student at **IIIT-Delhi** (Class of 2030)
+- 🏆 Consistently **top 1% in hackathons** (Top 25 at WeMakeDevs Environmental Hacks)
+- 🚀 Focused on clean UI, full-stack web apps, and practical AI tooling
 - 📍 Based in **Delhi, India**
-- 📫 Reach me at **kumarroshan2027@gmail.com**
+- 📫 Reach me at [kumarroshan2027@gmail.com](mailto:kumarroshan2027@gmail.com)
 
----
-
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 - **Languages:** Python, TypeScript, JavaScript, HTML, CSS
-- **Frameworks & Tools:** Next.js, Git, GitHub, Vercel, VS Code
+- **Frameworks & APIs:** Next.js, React, Gemini API, Flagsmith, OpenStreetMap
+- **Tools & Deployment:** Git, GitHub, Vercel, VS Code
 
----
+## 🚀 Featured Projects
+- **[TransitFlow Delhi](https://github.com/RoshankumarOG/transport-transitflow-delhi)** — Multi-modal Delhi bus & metro route planner with ETA predictions, fare comparisons, and interactive OpenStreetMap overlays.
 
-### 🚀 Featured Projects
-- **transport-transitflow-delhi** — Multi-modal Delhi transit planner and ETA predictor with interactive OpenStreetMap maps.
-- **flagsmith-experiment-by-_the-lord** — Switchyard: A no-login feature-flag rollout studio and experimentation playground built with Flagsmith.
-- **Ai-graph-agent** — AI Graph Agent web application.
+- **[Switchyard (Prompt-to-Experiment Studio)](https://github.com/RoshankumarOG/flagsmith-experiment-by-_the-lord)** — No-login feature-flag rollout studio and AI experimentation playground built with Next.js, Gemini API, and Flagsmith.
+
+- **[AeroAlert](https://aero-alert-seven.vercel.app)** — Environmental monitoring hackathon project (*Top 25, WeMakeDevs Environmental Hacks*).
+
+- **[AI Graph Agent](https://ai-agent-lemon-tau.vercel.app)** — Interactive AI Graph Agent web app built for Graph Hacks.
